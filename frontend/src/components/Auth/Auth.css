@@ -1,0 +1,103 @@
+.auth-container {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.auth-card {
+  background: white;
+  border-radius: 15px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 450px;
+}
+
+.auth-card h2 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.btn-block {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.auth-link {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+}
+
+.auth-link a {
+  color: #667eea;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+}
+
+/* Password strength meter */
+.password-strength {
+  margin-top: 8px;
+}
+
+.strength-bars {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  margin-bottom: 6px;
+}
+
+.strength-bars span {
+  display: block;
+  height: 6px;
+  border-radius: 4px;
+  background: #e9ecef;
+}
+
+.strength-bars.weak span.filled { background: #dc3545; }
+.strength-bars.medium span.filled { background: #ffc107; }
+.strength-bars.strong span.filled { background: #28a745; }
+
+.strength-label {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.strength-label.weak { color: #dc3545; }
+.strength-label.medium { color: #856404; }
+.strength-label.strong { color: #1e7e34; }
+
+.strength-hints {
+  list-style: none;
+  margin: 6px 0 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px 12px;
+  font-size: 12px;
+  color: #666;
+}
+
+.strength-hints li.ok { color: #28a745; }
+
+/* Minor enhancements */
+.auth-card {
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+.auth-card input {
+  transition: box-shadow 0.2s ease, transform 0.05s ease;
+}
+
+.auth-card input:focus {
+  transform: translateY(-1px);
+}
